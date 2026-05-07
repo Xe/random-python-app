@@ -5,5 +5,10 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "boto3>=1.43.5",
+    "python-dotenv>=1.2.2",
     "python-fasthtml>=0.13.4",
+    "python-multipart>=0.0.27",
+    "tigris-boto3-ext>=0.3.0",
+    "uuid-utils>=0.14.1",
 ]

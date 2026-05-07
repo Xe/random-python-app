@@ -2,3 +2,8 @@ __pycache__/
 *.py[cod]
 .venv/
 .sesskey
+.env
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
